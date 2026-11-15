@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "voly-unlocked-fallback-lock-error",
+  "original_repository": "voly-codes/voly",
+  "legacy_sources": [
+    "https://github.com/opensiro/upstream-old/blob/5e641ec9401b40800080791b2e490491522b1734/data/assessment-candidate-batches/2026-11-09-20.json",
+    "https://github.com/opensiro/upstream-old/blob/5e641ec9401b40800080791b2e490491522b1734/pilots/voly-s2/CONTRIBUTION_HANDOFF.md"
+  ],
+  "title": "Fail closed on cwd executor lock acquisition errors",
+  "work_state": "DELIVERED",
+  "next_action": "No engineering or outreach while owner_control is PAUSE; no maintenance commitment",
+  "source_revision": "38aa1bf7074f7b1e0f79f559dfa3fc97d75a073d",
+  "native_evidence": [
+    "https://github.com/opensiro/upstream-old/blob/5e641ec9401b40800080791b2e490491522b1734/pilots/voly-s2/native-fix.patch",
+    "https://github.com/opensiro/upstream-old/blob/5e641ec9401b40800080791b2e490491522b1734/pilots/voly-s2/CONTRIBUTION_HANDOFF.md"
+  ],
+  "work_branches": [],
+  "external_prs": [
+    "https://github.com/voly-codes/voly/pull/20"
+  ],
+  "last_event_id": null
+}
